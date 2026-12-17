@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FRED DIGITALS — practical digital guides, shortcuts and creator resources.">
+  <title>FRED DIGITALS — Knowledge. Tools. Shortcuts.</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="FRED DIGITALS home"><span class="brand-mark">F</span><span>FRED <b>DIGITALS</b></span></a>
+    <nav><a href="#products">Products</a><a href="#about">About</a><a href="#help">Help</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">THE DIGITAL DOWNLOAD STORE</div>
+      <h1>Knowledge.<br><span>Tools. Shortcuts.</span></h1>
+      <p>Small, practical digital resources to help you learn, create and get things done.</p>
+      <a class="primary-link" href="#products">Explore products <span>↘</span></a>
+      <div class="hero-note"><span class="dot"></span> Instant digital downloads after verified payment</div>
+    </section>
+
+    <section id="products" class="section">
+      <div class="section-head"><div><div class="eyebrow">THE COLLECTION</div><h2>Pick your next shortcut.</h2></div><div class="price-note">Every demo item <b>₹49</b></div></div>
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="eyebrow">WHY FRED DIGITALS</div>
+      <h2>Useful, clear and made for real life.</h2>
+      <p>We create concise digital guides and resources. Each listing should clearly explain what is included before you buy.</p>
+      <div class="trust-row"><div><b>01</b><span>Simple resources</span></div><div><b>02</b><span>Secure checkout</span></div><div><b>03</b><span>Digital delivery</span></div></div>
+    </section>
+
+    <section id="help" class="help section">
+      <div><div class="eyebrow">NEED HELP?</div><h2>Questions before buying?</h2><p>Contact the store owner for product questions, payment issues or download assistance.</p></div>
+      <a id="contact-link" class="outline-link" href="mailto:REPLACE-WITH-YOUR-EMAIL">Contact us ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand"><span class="brand-mark small">F</span><span>FRED <b>DIGITALS</b></span></div>
+    <div class="footer-links"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refunds.html">Refunds</a></div>
+    <small>© <span id="year"></span> FRED DIGITALS. All rights reserved.</small>
+  </footer>
+
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+  <div id="download-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="success-icon">✓</div>
+      <div class="eyebrow">PAYMENT VERIFIED</div>
+      <h2 id="modal-title">Your download is ready.</h2>
+      <p id="download-message">Your payment was verified. Use the secure link below to download your file.</p>
+      <a id="download-link" class="buy-button" href="#">Download your PDF <span>↓</span></a>
+      <button id="close-modal" class="text-button" type="button">Close</button>
+    </div>
+  </div>
+</body>
+</html>
